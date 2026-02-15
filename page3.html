@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Deepali 💕</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            height: 100vh;
+            background: linear-gradient(135deg, #718c2d, #54ccbe);
+            overflow: hidden;
+        }
+
+        .content {
+            text-align: center;
+            padding-top: 100px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .title {
+            font-size: 48px;
+            color: #c2590e;
+            margin-bottom: 20px;
+        }
+
+        .outro-text {
+            font-size: 22px;
+            max-width: 700px;
+            margin: auto;
+            color: #6eec07;
+            line-height: 1.7;
+            background: rgba(239, 3, 3, 0.894);
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.4);
+        }
+
+        .cool-btn {
+            margin-top: 40px;
+            padding: 15px 35px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            background: #ff4d88;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 10px 25px rgba(255, 0, 100, 0.4);
+        }
+
+        .cool-btn:hover {
+            transform: scale(1.1);
+            background: #ff1e6a;
+        }
+
+        /* Floating Hearts */
+        .heart {
+            position: absolute;
+            font-size: 24px;
+            animation: floatUp 8s linear infinite;
+            opacity: 0.8;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh);
+                opacity: 0;
+            }
+            50% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-10vh);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="content">
+        <h1 class="title">For You, Deepali 💗</h1>
+
+        <p class="outro-text">
+            Deepali, you are truly special to me 🌸 <br><br>
+            This little website is made with lots of love just for you.  
+            Your smile, your vibe, and your presence make everything feel brighter.  
+            <br><br>
+            I hope this small surprise made you smile 😊💞  
+            You deserve happiness, love, and all the cute moments in the world.  
+            <br><br>
+            Always stay happy and keep being the adorable person you are 💖
+        </p>
+
+        <button class="cool-btn" onclick="goHome()">
+            Restart 💘
+        </button>
+    </div>
+
+    <script>
+        // Restart Button Function (works even without external JS)
+        function goHome() {
+            window.location.href = "index.html";
+        }
+
+        // Floating Hearts Generator
+        const hearts = ["💖","💕","💘","💗","💞","💓","❤️","💗","💗","💗","💖","💕","💘","💗","💞","💓","❤️","💗","💗","💗"];
+
+        function createHearts() {
+            for (let i = 0; i < 20; i++) {
+                let heart = document.createElement("div");
+                heart.className = "heart";
+                heart.innerText = hearts[Math.floor(Math.random() * hearts.length)];
+                heart.style.left = Math.random() * 100 + "vw";
+                heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+                document.body.appendChild(heart);
+            }
+        }
+
+        createHearts();
+    </script>
+
+</body>
+</html>
